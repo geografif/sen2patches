@@ -1,0 +1,16 @@
+[general]
+name=Sen2Patches
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Downloads Sentinel-2 image patches dynamically based on vector polygon geometries.
+version=0.0.1
+author=Afif Fauzan
+email=m.afif.fau@gmail.com
+about=Sen2Patches extracts Sentinel-2 image patches directly from Microsoft Planetary Computer STAC catalog.
+tracker=https://github.com/geografif/sen2patches/issues
+repository=https://github.com/geografif/sen2patches
+tags=sentinel2,remote sensing,stac,rasters,planetary computer
+homepage=https://github.com/geografif/sen2patches
+experimental=False
+deprecated=False
+license=GPL-3.0
